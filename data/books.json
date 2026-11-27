@@ -1,0 +1,186 @@
+[
+    {
+        "id": 1,
+        "cover": "uploads\/1795696672_61dfc21c.jpg",
+        "judul": "Lord of Mysteries",
+        "pengarang": "Cuttlefish That Loves Diving (Yuan Ye)",
+        "penerbit": "WebNovel",
+        "tahun_terbit": 2018,
+        "stok_total": 22,
+        "stok_tersedia": 21,
+        "kategori": "Komik \/ Novel Grafis",
+        "genres": [
+            "Misteri",
+            "Pengembangan Diri",
+            "Sejarah",
+            "Petualangan",
+            "Fantasi"
+        ],
+        "sinopsis": "Lord of Mysteries (judul asli: 诡秘之主) adalah waralaba fantasi gelap asal Tiongkok yang berawal dari novel web karya Cuttlefish That Loves Diving (Yuan Ye), yang memadukan nuansa steampunk era Victoria, horor Lovecraftian, dan sistem kekuatan supranatural. Ceritanya mengikuti Zhou Mingrui yang terbangun di tubuh Klein Moretti dan harus bertahan hidup di tengah gereja ortodoks, organisasi rahasia, ramuan Beyonder, serta ancaman kegilaan"
+    },
+    {
+        "id": 2,
+        "cover": "uploads\/1795696888_c86cd238.jpg",
+        "judul": "Lord Of Mysteries 2: Circle Of Inevitability",
+        "pengarang": "Cuttlefish That Loves Diving (Yuan Ye)",
+        "penerbit": "WebNovel",
+        "tahun_terbit": 2023,
+        "stok_total": 47,
+        "stok_tersedia": 47,
+        "kategori": "Komik \/ Novel Grafis",
+        "genres": [
+            "Fantasi",
+            "Thriller",
+            "Petualangan"
+        ],
+        "sinopsis": "Circle of Inevitability (Lord of Mysteries 2: Circle of Inevitability atau Lingkaran Keniscayaan) adalah novel web fantasi misteri karya Cuttlefish That Loves Diving yang menjadi sekuel Lord of the Mysteries, mengisahkan petualangan Lumian Lee yang terjebak dalam lingkaran mimpi dan konspirasi okultisme di Desa Cordu."
+    },
+    {
+        "id": 3,
+        "cover": "uploads\/1795697205_41b38694.jpg",
+        "judul": "10 Dosa Besar Soeharto",
+        "pengarang": "Wimanjaya K. Liotohe",
+        "penerbit": "Upaya Warga Negara",
+        "tahun_terbit": 1998,
+        "stok_total": 98,
+        "stok_tersedia": 98,
+        "kategori": "Biografi",
+        "genres": [
+            "Horor",
+            "Sejarah",
+            "Drama"
+        ],
+        "sinopsis": "Buku 10 Dosa Besar Soeharto ditulis oleh Wimanjaya K. Liotohe dan terbit pada masa Reformasi 1998 melalui penerbit Upaya Warga Negara. Buku singkat ini merangkum kritik tajam dan tuduhan politik terhadap pemerintahan Orde Baru Soeharto."
+    },
+    {
+        "id": 4,
+        "cover": "uploads\/1795769867_80713e27.jpg",
+        "judul": "Laskar Pelangi",
+        "pengarang": "Andrea Hirata",
+        "penerbit": "Bentang Pustaka",
+        "tahun_terbit": 2005,
+        "stok_total": 5,
+        "stok_tersedia": 4,
+        "kategori": "Fiksi",
+        "genres": [
+            "Drama",
+            "Petualangan"
+        ],
+        "sinopsis": "Kisah perjuangan sepuluh anak dari keluarga kurang mampu di Pulau Belitung yang menempuh pendidikan di sekolah dasar sederhana penuh keterbatasan namun sarat semangat."
+    },
+    {
+        "id": 5,
+        "cover": "uploads\/1795769891_3694e8c8.jpg",
+        "judul": "Bumi Manusia",
+        "pengarang": "Pramoedya Ananta Toer",
+        "penerbit": "Hasta Mitra",
+        "tahun_terbit": 1980,
+        "stok_total": 3,
+        "stok_tersedia": 2,
+        "kategori": "Fiksi",
+        "genres": [
+            "Sejarah",
+            "Drama",
+            "Romansa"
+        ],
+        "sinopsis": "Roman sejarah berlatar masa kolonial Hindia Belanda yang mengikuti perjalanan Minke, seorang pemuda pribumi terpelajar yang memperjuangkan martabat dan keadilan."
+    },
+    {
+        "id": 6,
+        "cover": "uploads\/1795769909_87969f45.jpg",
+        "judul": "Filosofi Teras",
+        "pengarang": "Henry Manampiring",
+        "penerbit": "Penerbit Buku Kompas",
+        "tahun_terbit": 2018,
+        "stok_total": 4,
+        "stok_tersedia": 4,
+        "kategori": "Non-Fiksi",
+        "genres": [
+            "Filsafat",
+            "Psikologi",
+            "Pengembangan Diri"
+        ],
+        "sinopsis": "Pengantar praktis filsafat Stoikisme kuno yang dikemas relevan untuk mengatasi kecemasan, emosi negatif, dan tekanan hidup sehari-hari."
+    },
+    {
+        "id": 7,
+        "cover": "uploads\/1795769927_41e69c3b.jpg",
+        "judul": "Clean Code",
+        "pengarang": "Robert C. Martin",
+        "penerbit": "Prentice Hall",
+        "tahun_terbit": 2008,
+        "stok_total": 2,
+        "stok_tersedia": 1,
+        "kategori": "Referensi \/ Akademik",
+        "genres": [
+            "Teknologi",
+            "Sains"
+        ],
+        "sinopsis": "Panduan komprehensif bagi pengembang perangkat lunak mengenai prinsip, pola, dan praktik menulis kode program yang bersih, mudah dibaca, serta mudah dipelihara."
+    },
+    {
+        "id": 8,
+        "cover": "uploads\/1795769945_7f954278.jpg",
+        "judul": "Atomic Habits",
+        "pengarang": "James Clear",
+        "penerbit": "Gramedia Pustaka Utama",
+        "tahun_terbit": 2019,
+        "stok_total": 1,
+        "stok_tersedia": 0,
+        "kategori": "Non-Fiksi",
+        "genres": [
+            "Pengembangan Diri",
+            "Psikologi"
+        ],
+        "sinopsis": "Metode sistematis membangun kebiasaan baik dan menghilangkan kebiasaan buruk melalui perubahan kecil sebesar satu persen setiap hari."
+    },
+    {
+        "id": 9,
+        "cover": "uploads\/1795769982_83d0ef25.jpg",
+        "judul": "Laut Bercerita",
+        "pengarang": "Leila S. Chudori",
+        "penerbit": "Kepustakaan Populer Gramedia",
+        "tahun_terbit": 2017,
+        "stok_total": 3,
+        "stok_tersedia": 3,
+        "kategori": "Fiksi",
+        "genres": [
+            "Sejarah",
+            "Drama",
+            "Misteri"
+        ],
+        "sinopsis": "Novel yang menuturkan persahabatan, cinta, dan kehilangan dari sudut pandang para aktivis mahasiswa tahun 1998 beserta keluarga yang ditinggalkan."
+    },
+    {
+        "id": 10,
+        "cover": "uploads\/1795769998_f3199061.jpg",
+        "judul": "Catatan Seorang Demonstran",
+        "pengarang": "Soe Hok Gie",
+        "penerbit": "LP3ES",
+        "tahun_terbit": 1983,
+        "stok_total": 2,
+        "stok_tersedia": 2,
+        "kategori": "Biografi",
+        "genres": [
+            "Sejarah",
+            "Filsafat"
+        ],
+        "sinopsis": "Kumpulan catatan harian dan pemikiran kritis Soe Hok Gie mengenai dinamika sosial-politik Indonesia pada era 1960-an."
+    },
+    {
+        "id": 11,
+        "cover": "uploads\/1795770016_27df2326.jpg",
+        "judul": "Ensiklopedia Sains Modern",
+        "pengarang": "Tim Redaksi Ilmu Pengetahuan",
+        "penerbit": "Gramedia Widiasarana",
+        "tahun_terbit": 2021,
+        "stok_total": 3,
+        "stok_tersedia": 3,
+        "kategori": "Ensiklopedia",
+        "genres": [
+            "Sains",
+            "Teknologi"
+        ],
+        "sinopsis": "Referensi visual dan penjelasan ringkas mengenai penemuan fisika, biologi, astronomi, serta teknologi komputasi modern."
+    }
+]

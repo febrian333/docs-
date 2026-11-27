@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "member_id": 1,
+    "book_id": 1,
+    "tanggal_pinjam": "2026-11-24",
+    "jatuh_tempo": "2026-12-01",
+    "tanggal_kembali": null,
+    "denda": 0,
+    "status": "Dipinjam"
+  },
+  {
+    "id": 2,
+    "member_id": 2,
+    "book_id": 2,
+    "tanggal_pinjam": "2026-11-15",
+    "jatuh_tempo": "2026-11-22",
+    "tanggal_kembali": null,
+    "denda": 5000,
+    "status": "Terlambat"
+  },
+  {
+    "id": 3,
+    "member_id": 3,
+    "book_id": 4,
+    "tanggal_pinjam": "2026-11-25",
+    "jatuh_tempo": "2026-12-02",
+    "tanggal_kembali": null,
+    "denda": 0,
+    "status": "Dipinjam"
+  },
+  {
+    "id": 4,
+    "member_id": 3,
+    "book_id": 5,
+    "tanggal_pinjam": "2026-11-17",
+    "jatuh_tempo": "2026-11-24",
+    "tanggal_kembali": null,
+    "denda": 3000,
+    "status": "Terlambat"
+  },
+  {
+    "id": 5,
+    "member_id": 4,
+    "book_id": 3,
+    "tanggal_pinjam": "2026-11-02",
+    "jatuh_tempo": "2026-11-09",
+    "tanggal_kembali": "2026-11-08",
+    "denda": 0,
+    "status": "Dikembalikan"
+  },
+  {
+    "id": 6,
+    "member_id": 1,
+    "book_id": 6,
+    "tanggal_pinjam": "2026-10-20",
+    "jatuh_tempo": "2026-10-27",
+    "tanggal_kembali": "2026-10-30",
+    "denda": 3000,
+    "status": "Dikembalikan"
+  }
+]

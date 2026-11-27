@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "kode": "AGT-001",
+        "nama": "Merlin Hermes",
+        "kontak": "0812-3456-7890",
+        "alamat": "Jalan Forsaken Land of God"
+    },
+    {
+        "id": 2,
+        "kode": "AGT-002",
+        "nama": "Raka Pratama",
+        "kontak": "0812-3456-7801",
+        "alamat": "Jl. Merdeka No. 14, Bandung"
+    },
+    {
+        "id": 3,
+        "kode": "AGT-003",
+        "nama": "Nadia Putri Maharani",
+        "kontak": "0857-9821-4410",
+        "alamat": "Jl. Dipatiukur No. 88, Bandung"
+    },
+    {
+        "id": 4,
+        "kode": "AGT-004",
+        "nama": "Dimas Saputra",
+        "kontak": "dimas.saputra@email.com",
+        "alamat": "Jl. Soekarno-Hatta No. 210, Bandung"
+    },
+    {
+        "id": 5,
+        "kode": "AGT-005",
+        "nama": "Siti Rahmawati",
+        "kontak": "0821-7743-1129",
+        "alamat": "Komplek Permata Hijau Blok C4, Cimahi"
+    },
+    {
+        "id": 6,
+        "kode": "AGT-006",
+        "nama": "Fajar Nugroho",
+        "kontak": "0896-5512-9034",
+        "alamat": ""
+    }
+]
